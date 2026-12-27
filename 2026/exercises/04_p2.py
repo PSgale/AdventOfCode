@@ -1,6 +1,4 @@
-import string
-
-from helpers import gcd, readFileLines
+from helpers import readFileLines
 
 # Function that constructs a pattern of a given length from a barcode string
 def getPatternWithLength(pattern_length, barcode, isDebug=False):
